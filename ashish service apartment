@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<h1>Your Cozy Stay in Pokhara</h1>
+</div>
+
+<section id="about">
+<h2>About Us</h2>
+<p>
+Our cozy studio rooms in the heart of Pokhara offer comfort and convenience. Enjoy equipped kitchens, attached bathrooms,
+comfy beds, smart TV, free Wi-Fi and stunning 360° rooftop Himalayan and Pokhara valley views.
+Just 1-minute walk to bus stop & taxi stand.
+Perfect for short or long stays.
+</p>
+</section>
+
+<section id="rooms">
+<h2>Rooms & Pricing</h2>
+<div class="rooms">
+<div class="card">
+<h3>Single Room</h3>
+<p>Price: NPR 1500 / night</p>
+</div>
+<div class="card">
+<h3>Double Room</h3>
+<p>Price: NPR 1700 - 2500 / night</p>
+</div>
+</div>
+<p>📅 Monthly discount available — contact us!</p>
+<br>
+<a href="https://www.airbnb.com.au/hosting/listings/editor/1313957571097373094/details/photo-tour" class="btn" target="_blank">Book on Airbnb</a>
+<a href="https://www.booking.com" class="btn" target="_blank">Book on Booking.com</a>
+</section>
+
+<section id="facilities">
+<h2>Facilities</h2>
+<div class="facilities">
+<div class="card">✅ Wi‑Fi</div>
+<div class="card">✅ Hot & Cold Shower</div>
+<div class="card">✅ Parking</div>
+<div class="card">✅ Kitchen with utensils</div>
+<div class="card">✅ Attached Bathroom</div>
+<div class="card">✅ BBQ Stand</div>
+<div class="card">✅ 360° Rooftop View</div>
+<div class="card">✅ Trekking Guide on request</div>
+<div class="card">✅ Laundry Service</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2>Gallery</h2>
+<div class="rooms">
+<div class="card">Photo 1</div>
+<div class="card">Photo 2</div>
+<div class="card">Photo 3</div>
+<div class="card">Photo 4</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>📍 Nilgiri Galli, Pokhara, Kaski, Gandaki Province</p>
+<p>📞 +977 9709669318</p>
+<p>✉️ Pariyar.ashish01@gmail.com</p>
+<p>📱 Instagram / Facebook: Ashish Service Apartment</p>
+<div style="margin-top:20px;">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.247!2d83.9856!3d28.2096" width="100%" height="300" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"></iframe>
+</div>
+</section>
+
+<footer>
+© 2025 Ashish Service Apartment, Pokhara. All Rights Reserved.
+</footer>
+</body>
+</html>
